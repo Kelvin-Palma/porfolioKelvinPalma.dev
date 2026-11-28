@@ -1,4 +1,5 @@
 ---
+import { withBase } from "@/utils/url"
  const personalImageAlt = "Kelvin Palma"
 ---
 
@@ -19,7 +20,7 @@
     </p>
   </div>
 
-  <img width="200" height="200" src="/me.png" alt={personalImageAlt} class="order-1 object-cover w-64 h-full p-1 lg:p-2 lg:w-64 aspect-square rounded-2xl bg-black/20 dark:bg-yellow-500/5 ring-1 ring-black/70 dark:ring-white/20 " style="object-position: 50% 70%">
+  <img width="200" height="200" src={withBase("/me.png")} alt={personalImageAlt} class="order-1 object-cover w-64 h-full p-1 lg:p-2 lg:w-64 aspect-square rounded-2xl bg-black/20 dark:bg-yellow-500/5 ring-1 ring-black/70 dark:ring-white/20 " style="object-position: 50% 70%">
 
 </article>
 

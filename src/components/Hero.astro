@@ -1,4 +1,5 @@
 ---
+import { withBase } from "@/utils/url"
 const personalImageAlt = "Miguel Ángel"
 import Badge from "@/components/Badge.astro"
 import LinkedInIcon from "@/components/icons/LinkedIn.astro"
@@ -10,7 +11,7 @@ import SocialPill from "@/components/SocialPill.astro"
   <div class="flex gap-4 mb-4">
     <img
       class="rounded-full shadow-lg size-16"
-      src="/kelvinpalma.webp"
+      src={withBase("/kelvinpalma.webp")}
       alt={personalImageAlt}
     />
     <a

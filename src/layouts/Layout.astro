@@ -1,4 +1,5 @@
 ---
+import { withBase } from "@/utils/url"
 import "@fontsource-variable/onest"
 
 import Header from "../components/Header.astro"
@@ -19,7 +20,7 @@ const { description, title } = Astro.props
     <meta charset="UTF-8" />
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href={withBase("/favicon.svg")} />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
     <ViewTransitions />

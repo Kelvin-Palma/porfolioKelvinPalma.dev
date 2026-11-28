@@ -1,4 +1,5 @@
 ---
+import { withBase } from "@/utils/url"
 import ThemeToggle from "./ThemeToggle.astro"
 
 const navItems = [
@@ -6,19 +7,19 @@ const navItems = [
   {
     title: "Experiencia",
     label: "experiencia",
-    url: "/#experiencia",
+    url: withBase("/#experiencia"),
   },
   */
 
   {
     title: "Proyectos",
     label: "proyectos",
-    url: "/#proyectos",
+    url: withBase("/#proyectos"),
   },
   {
     title: "Sobre mí",
     label: "sobre-mi",
-    url: "/#sobre-mi",
+    url: withBase("/#sobre-mi"),
   },
   {
     title: "Contacto",
